@@ -9,7 +9,7 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.540",
+    "@remotion/cli": "4.0.549",
     "@remotion/google-fonts": "4.0.540",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
